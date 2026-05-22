@@ -1,0 +1,25 @@
+2026-05-22 11:19:00,264 - INFO - ===== Test Login Started =====
+2026-05-22 11:19:00,265 - INFO - User data loaded successfully
+2026-05-22 11:19:04,655 - INFO - Application opened
+2026-05-22 11:19:06,678 - INFO - Login action performed
+2026-05-22 11:19:11,364 - INFO - Dashboard validation successful
+2026-05-22 11:32:27,132 - INFO - ===== Test Login Started =====
+2026-05-22 11:32:27,135 - INFO - User data loaded successfully
+2026-05-22 11:32:30,834 - INFO - Application opened
+2026-05-22 11:32:32,585 - INFO - Login action performed
+2026-05-22 11:32:35,413 - INFO - Dashboard validation successful
+2026-05-22 12:10:09,514 - INFO - ===== Test Login Started =====
+2026-05-22 12:10:09,516 - INFO - User data loaded successfully
+2026-05-22 12:10:15,468 - INFO - Application opened
+2026-05-22 12:10:17,649 - INFO - Login action performed
+2026-05-22 12:10:19,033 - INFO - Dashboard validation successful
+2026-05-22 12:38:37,615 - INFO - ===== Test Login Started =====
+2026-05-22 12:38:37,616 - INFO - User data loaded successfully
+2026-05-22 12:38:44,615 - INFO - Application opened
+2026-05-22 12:39:03,662 - INFO - Login action performed
+2026-05-22 12:39:03,831 - INFO - Dashboard validation successful
+2026-05-22 12:59:35,318 - INFO - ===== Test Login Started =====
+2026-05-22 12:59:35,319 - INFO - User data loaded successfully
+2026-05-22 12:59:40,530 - INFO - Application opened
+2026-05-22 12:59:49,389 - INFO - Login action performed
+2026-05-22 12:59:49,520 - INFO - Dashboard validation successful
