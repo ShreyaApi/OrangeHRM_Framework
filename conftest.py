@@ -9,7 +9,7 @@ def browser():
     with sync_playwright() as p:
 
         browser = p.chromium.launch(
-            headless=False, slow_mo=1500, args=["--start-maximized"]
+            headless=True, slow_mo=0, args=["--start-maximized"]
         )
 
         yield browser
